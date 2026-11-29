@@ -401,6 +401,9 @@ impulsado por boozang, ejercicios únicos para poner a prueba tus habilidades de
 - [LetCode.in ](https://letcode.in/test "LetCode.in ")
 Muchos ejemplos de elementos para la práctica de automatización de pruebas E2E.
 
+- [GoodDeal by Delta-QA](https://delta-qa.com/playground/ "GoodDeal by Delta-QA")
+Tienda de ropa deportiva para practicar: búsqueda, filtros, talla obligatoria, carrito con código promocional y pago con tarjetas de prueba. Idéntica en cada visita, salvo los números de pedido y de ticket.
+
 ## API Testing ![Api-testing](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/api-testing.png "Api-testing")
 
 - [Restful-Booker](https://restful-booker.herokuapp.com/ "Restful-Booker")
