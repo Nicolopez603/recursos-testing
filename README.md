@@ -1,6 +1,8 @@
 # Recursos sobre Testing
 
-![Testing](https://www.tecnologias-informacion.com/stesting.jpg "Testing")
+[![Chequeo de links](https://github.com/Nicolopez603/recursos-testing/actions/workflows/links.yml/badge.svg)](https://github.com/Nicolopez603/recursos-testing/actions/workflows/links.yml)
+
+> 🗓️ **Última actualización:** diciembre 2026. Los links se verifican automáticamente todas las semanas.
 
 --------
 
@@ -14,7 +16,7 @@
 
 ---------
 
-- #### The main objective of this repository is to **share** the material for research and learning, it will be updated as more information is found and/or they want to contribute respectively. The material is divided into ESP (Spanish) and ENG. (Spanish)
+- #### The main objective of this repository is to **share** the material for research and learning, it will be updated as more information is found and/or they want to contribute respectively. The material is divided into ESP (Spanish) and ENG (English).
 
 - #### Finally: I'm sure everyone who comes across this repository has something they want to contribute. Please read the last section on **How to Contribute** and feel free to add anything to the list!
 
@@ -26,7 +28,7 @@
 ## `Tabla de Contenido | Table of Contents`
 
 
-ESP & ENG | ![es] | ![en]
+ESP & ENG | <img src="assets/es.png" width="20" alt="ES"> | <img src="assets/en.png" width="20" alt="EN">
 ------------- | ------------- | --------------- |
 [`Referentes`](#Referentes)  | Canales Informativos y de educacion de referentes como tambien sus redes | Informative and educational referral channels as well as their networks
 [`Paginas & Blogs`](#Paginas-Blog-Informativos)  | Contenido hecho por referentes.| Content made by referents.
@@ -37,6 +39,7 @@ ESP & ENG | ![es] | ![en]
 [`Talks & Webinars`](#Talks-Webinars) | Contenido Informativo.| Informative Content.
 [`Material para practicar`](#Paginas-para-practicar) | Excelente seccion a la hora de practicar.| Excellent section for practice.
 [`Roadmap QA`](#Roadmap-QA) | Guia para tener en cuenta.| Guidance to consider.
+[`IA aplicada al Testing`](#IA-Testing) | Agentes, MCP y evaluación de LLMs.| Agents, MCP and LLM evaluation.
 [`Herramientas - Tools`](#Herramientas) | Herramientas con distintos lenguajes & Frameworks.| Tools with different languages & Frameworks.
 [`Cursos & Tutoriales - Free Courses & Tutorials`](#Cursos-Gratuitos) | Material teórico y práctico gratuito | Free theoretical and practical material
 [`Contribuir`](#Contribuir) | Como contribuir al repositorio | How to contribute to the repository
@@ -46,109 +49,98 @@ ESP & ENG | ![es] | ![en]
 <a name="Referentes"></a>
 # Referentes 
 
-| Nombre             | Twitter                                                | Youtube                                                                            | Twitch                                                              | Linkedin                                                                 | Idioma  |
-| ------------------ | ------------------------------------------------------ | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------- |
-| Nadia Cavalleri    | [![twitter]](https://twitter.com/NadiaCavalleri)   | [![youtube]](http://youtube.com/c/NadiaSoledadCavalleri/videos)                |                                                                     | [![linkedin]](https://www.linkedin.com/in/ncavalleri/)               | ![es] |
-| Carlos Gauto       | [![twitter]](https://twitter.com/char\_automatiza) | [![youtube]](https://www.youtube.com/c/CharlyAutomatiza)                       | [![twitch]](https://www.twitch.tv/charlyautomatiza)             | [![linkedin]](https://www.linkedin.com/in/gautocarlos/)              | ![es]
-| Federico Toledo       | [![twitter]](https://twitter.com/fltoledo) |                        |              | [![linkedin]](https://www.linkedin.com/in/federicotoledo/)              | ![es] |
-| Diego Gavilanes    | [![twitter]](https://twitter.com/thetesteriam)     |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/diego-gavilanes-azambuya/) | ![es] |
-| Damian Pereira     | [![twitter]](https://twitter.com/damianpereira86)  |  |                                                                                  | [![linkedin]](https://www.linkedin.com/in/damian-pereira/)      | ![es]                                                                  |
-| Joan Esquivel      | [![twitter]](https://twitter.com/joanmediaes)      | [![youtube]](https://www.youtube.com/channel/UC46Yt3QNDiA1rK60E2Y\_YnQ/videos) |                                                                     | [![linkedin]](https://www.linkedin.com/in/joanesquivel/)             | ![es] |
-| Patricio Miner     | [![twitter]](https://twitter.com/RangeTester)      | [![youtube]](https://www.youtube.com/c/TheFreeRangeTester)                     |                                                                     | [![linkedin]](https://www.linkedin.com/in/patricio-m-690b3729/)      | ![es] |
-| Esteban Balvin     |                                                        | [![youtube]](https://www.youtube.com/c/GeekQA)                                 |                                                                     | [![linkedin]](https://www.linkedin.com/in/esteban-balvin-763a6773/)  | ![es] |
-| Pablo Soifer       | [![twitter]](https://twitter.com/PabloSoifer1)     | [![youtube]](https://www.youtube.com/c/Draculinio)                             |                                                                     | [![linkedin]](https://www.linkedin.com/in/pablo-soifer-9a087322/)    | ![es] |
-| Leonardo Corrales  | [![twitter]](https://twitter.com/Leocorrales84)    |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/leonardo-corrales/)        | ![es] |
-| Edgardo Crovetto   | [![twitter]](https://twitter.com/edgardocrovetto)  |     |                                                                               | [![linkedin]](https://www.linkedin.com/in/edgardocrovetto/)     | ![es]                                                                  |
-| Karine Ramos       |                                                        | [![youtube]](https://www.youtube.com/c/QualityStream/videos)                   |                                                                     | [![linkedin]](https://www.linkedin.com/in/karine-ramos-02006485/)    | ![es] |
-| Matias Pirez       | [![twitter]](https://twitter.com/matiaspirez)      | [![youtube]](https://www.youtube.com/c/TestingParaTodos/videos)                |                                                                     | [![linkedin]](https://www.linkedin.com/in/matiaspirez/)              | ![es] |
-| Elyer Maldonado    |                                                        | [![youtube]](https://www.youtube.com/c/Saitest/videos)                         |                                                                     | [![linkedin]](https://www.linkedin.com/in/elyermad/)                 | ![es] |
-| Damian Meydac Jean |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/damianmeydacjean/)         | ![es] |
-| Alfred Tejeda      | [![twitter]](https://twitter.com/atejeda\_qa)      |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/alfredtejeda/)             | ![es] |
-| Irene Valentina    |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/irerda/)                   | ![es] |
-| Florencia Teves    |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/florenciateves/)           | ![es] |
-| Olga Carreras      | [![twitter]](https://twitter.com/olgacarreras)     | [![youtube]](https://www.youtube.com/user/UsableyAccesible)                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/olgacarreras/)             | ![es] |
-| Fabrizio Otranto   |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/fabrizio-otranto/)         | ![es] |
-| Leonardo Espindola | [![twitter]](https://twitter.com/espindolaleoapi)  | [![youtube]](https://www.youtube.com/c/LeonardoExequielEspindola/videos)       |                                                                     | [![linkedin]](https://www.linkedin.com/in/leonardoespindola/)        | ![es] |
-| Lisandra Armas     | [![twitter]](https://twitter.com/lisyarmas)        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/lisandra-armas-aguila/)    | ![es] |
-| Francisco Moreno   | [![twitter]](https://twitter.com/morvader)         |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/franciscomorenosanz/)      | ![es] |
-| Delvis Echeverria  | [![twitter]](https://twitter.com/DelvisEcheverri)  |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/delvisecheverria/)         | ![es] |
-| Ximena Romero      | [![twitter]](https://twitter.com/ximer81)          |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/ximena-romero-2a225269/)   | ![es] |
-| Angie Jones        | [![twitter]](https://twitter.com/techgirl1908)     | [![youtube]](https://www.youtube.com/user/angieluvboo)                         |                                                                     | [![linkedin]](https://www.linkedin.com/in/angiejones/)               | ![en] |
-| Janet Gregory      | [![twitter]](https://twitter.com/janetgregoryca)   |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/janetgregory/)             | ![en] |
-| Eran Kinsbruner    | [![twitter]](https://twitter.com/ek121268)         |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/erankinsbruner/)           | ![en] |
-| Simon Prior        | [![twitter]](https://twitter.com/LeadTestInclude)  |        |                                                                            | [![linkedin]](https://www.linkedin.com/in/simon-prior-0499372/) | ![en]                                                                  |
-| Tristan Lombard    | [![twitter]](https://twitter.com/TristanLombard2)  |         |                                                                           | [![linkedin]](https://www.linkedin.com/in/tristanlombard/)      | ![en]                                                                  |
-| Erika Chestnut     | [![twitter]](https://twitter.com/erika\_chestnut)  |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/erikachestnut/)            | ![en] |
-| Katya Aronov       |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/katya-aronov/)             | ![en] |
-| Ian Goddard        |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/goddardian/)               | ![en] |
-| Lisi Hocke         | [![twitter]](https://twitter.com/lisihocke)        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/lisihocke/)                | ![en] |
-| Lisa Crispin       |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/lisa-crispin-88420a/)      | ![en] |
-| Carlos Kidman      | [![twitter]](https://twitter.com/CarlosKidman)     | [![youtube]](https://www.youtube.com/channel/UCNvYBOCETf7MByrYKDTU3fQ/videos)  |                                                                     | [![linkedin]](https://www.linkedin.com/in/carlos-kidman/)            | ![en] |
-| James Bach         | [![twitter]](https://twitter.com/jamesmarcusbach)  |          |                                                                          | [![linkedin]](https://www.linkedin.com/in/james-bach-6188a811/) | ![en]                                                                  |
-| John Ferguson      |                                                        |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/in/john-ferguson-smart/)      | ![en] |
-| Under-Test         | [![twitter]](https://twitter.com/undertest\_es)    | [![youtube]](https://www.youtube.com/channel/UCRmodhs9u-WAk98URjaCo1w/videos)  |                                                                     | [![linkedin]](https://www.linkedin.com/company/under-test/)          | ![es] |
-| Quassure           | [![twitter]](https://twitter.com/QuassureUY)       |                                                                                    |                                                                     | [![linkedin]](https://www.linkedin.com/company/quassure/)            | ![es] |
-| MoT                | [![twitter]](https://twitter.com/ministryoftest)   | [![youtube]](https://www.youtube.com/c/MinistryofTesting)                      |                                                                     | [![linkedin]](https://www.linkedin.com/company/ministry-of-testing/) | ![es] |
-| TestingAR          | [![twitter]](https://twitter.com/TestingARMeetup)  | [![youtube]](https://www.youtube.com/c/TestingARMeetup/videos)                 |                                                                     |                                                                          | ![es] |
-| TestingChannel     | [![twitter]](https://twitter.com/testingchannel\_) | [![youtube]](https://www.youtube.com/channel/UC5LNk2IIWBlDChd6XhbqVMQ/videos)  | [![twitch]](https://www.twitch.tv/testingchannelTV)             |                                                                          | ![es] |
-| Abstracta          | [![twitter]](https://twitter.com/AbstractaUS)      | [![youtube]](https://www.youtube.com/c/AbstractaUS/videos)                     |                                                                     | [![linkedin]](https://www.linkedin.com/company/abstracta/)           | ![es] |
-| Northem Quality    | [![twitter]](https://twitter.com/northemquality)   | [![youtube]](https://www.youtube.com/channel/UCwZLYUjn3gVV83Q0rontKaw/videos)  |                                                                     | [![linkedin]](https://www.linkedin.com/company/northemquality/)      | ![es] |
-| QA Minds           |                                                        | [![youtube]](https://www.youtube.com/c/QAMINDS/videos)                         |                                                                     | [![linkedin]](https://www.linkedin.com/company/qamindslab/)          | ![es] |
-| ArgenTesting       |                                                        | [![youtube]](https://www.youtube.com/c/Argentesting/videos)                    |                                                                     | [![linkedin]](https://www.linkedin.com/company/argentesting/)        | ![es] |
-| TestingUY          | [![twitter]](https://twitter.com/testingUY)        | [![youtube]](https://www.youtube.com/c/TestingUy/videos)                       |                                                                     | [![linkedin]](https://www.linkedin.com/company/testinguy/)           | ![es] |
-| Guillermo Marchebout | [![twitter]](https://twitter.com/marchebout90) | [![youtube]](https://www.youtube.com/channel/UCxeIAbR_YnUqB09qcApkofg) | | | ![es] |
+| Nombre | Redes | Idioma |
+| ------ | ----- | :----: |
+| Nadia Cavalleri | <a href="https://x.com/NadiaCavalleri"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="http://youtube.com/c/NadiaSoledadCavalleri/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/ncavalleri/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Carlos Gauto | <a href="https://x.com/char_automatiza"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/CharlyAutomatiza"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.twitch.tv/charlyautomatiza">Twitch</a> <a href="https://www.linkedin.com/in/gautocarlos/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Federico Toledo | <a href="https://x.com/fltoledo"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/federicotoledo/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Diego Gavilanes | <a href="https://x.com/thetesteriam"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/diego-gavilanes-azambuya/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Damian Pereira | <a href="https://x.com/damianpereira86"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/damian-pereira/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Joan Esquivel | <a href="https://x.com/joanmediaes"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UC46Yt3QNDiA1rK60E2Y_YnQ/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/joanesquivel/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Patricio Miner | <a href="https://x.com/RangeTester"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/TheFreeRangeTester"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/patricio-m-690b3729/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Esteban Balvin | <a href="https://www.youtube.com/c/GeekQA"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/esteban-balvin-763a6773/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Pablo Soifer | <a href="https://x.com/PabloSoifer1"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/Draculinio"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/pablo-soifer-9a087322/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Leonardo Corrales | <a href="https://x.com/Leocorrales84"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/leonardo-corrales/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Edgardo Crovetto | <a href="https://x.com/edgardocrovetto"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/edgardocrovetto/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Karine Ramos | <a href="https://www.youtube.com/c/QualityStream/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/karine-ramos-02006485/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Matias Pirez | <a href="https://x.com/matiaspirez"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/TestingParaTodos/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/matiaspirez/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Elyer Maldonado | <a href="https://www.youtube.com/c/Saitest/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/elyermad/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Damian Meydac Jean | <a href="https://www.linkedin.com/in/damianmeydacjean/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Alfred Tejeda | <a href="https://x.com/atejeda_qa"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/alfredtejeda/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Irene Valentina | <a href="https://www.linkedin.com/in/irerda/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Florencia Teves | <a href="https://www.linkedin.com/in/florenciateves/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Olga Carreras | <a href="https://x.com/olgacarreras"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/user/UsableyAccesible"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/olgacarreras/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Fabrizio Otranto | <a href="https://www.linkedin.com/in/fabrizio-otranto/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Leonardo Espindola | <a href="https://x.com/espindolaleoapi"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/LeonardoExequielEspindola/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/leonardoespindola/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Lisandra Armas | <a href="https://x.com/lisyarmas"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/lisandra-armas-aguila/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Francisco Moreno | <a href="https://x.com/morvader"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/franciscomorenosanz/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Delvis Echeverria | <a href="https://x.com/DelvisEcheverri"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/delvisecheverria/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Ximena Romero | <a href="https://x.com/ximer81"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/ximena-romero-2a225269/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Angie Jones | <a href="https://x.com/techgirl1908"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/user/angieluvboo"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/angiejones/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Janet Gregory | <a href="https://x.com/janetgregoryca"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/janetgregory/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Eran Kinsbruner | <a href="https://x.com/ek121268"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/erankinsbruner/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Simon Prior | <a href="https://x.com/LeadTestInclude"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/simon-prior-0499372/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Tristan Lombard | <a href="https://x.com/TristanLombard2"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/tristanlombard/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Erika Chestnut | <a href="https://x.com/erika_chestnut"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/erikachestnut/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Katya Aronov | <a href="https://www.linkedin.com/in/katya-aronov/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Ian Goddard | <a href="https://www.linkedin.com/in/goddardian/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Lisi Hocke | <a href="https://x.com/lisihocke"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/lisihocke/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Lisa Crispin | <a href="https://www.linkedin.com/in/lisa-crispin-88420a/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Carlos Kidman | <a href="https://x.com/CarlosKidman"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UCNvYBOCETf7MByrYKDTU3fQ/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/in/carlos-kidman/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| James Bach | <a href="https://x.com/jamesmarcusbach"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/in/james-bach-6188a811/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| John Ferguson | <a href="https://www.linkedin.com/in/john-ferguson-smart/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| Under-Test | <a href="https://x.com/undertest_es"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UCRmodhs9u-WAk98URjaCo1w/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/under-test/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Quassure | <a href="https://x.com/QuassureUY"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.linkedin.com/company/quassure/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Ministry of Testing (MoT) | <a href="https://x.com/ministryoftest"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/MinistryofTesting"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/ministry-of-testing/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/en.png" width="20" alt="EN"> |
+| TestingAR | <a href="https://x.com/TestingARMeetup"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/TestingARMeetup/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| TestingChannel | <a href="https://x.com/testingchannel_"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UC5LNk2IIWBlDChd6XhbqVMQ/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.twitch.tv/testingchannelTV">Twitch</a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Abstracta | <a href="https://x.com/AbstractaUS"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/AbstractaUS/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/abstracta/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Northem Quality | <a href="https://x.com/northemquality"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UCwZLYUjn3gVV83Q0rontKaw/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/northemquality/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| QA Minds | <a href="https://www.youtube.com/c/QAMINDS/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/qamindslab/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| ArgenTesting | <a href="https://www.youtube.com/c/Argentesting/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/argentesting/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| TestingUY | <a href="https://x.com/testingUY"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/c/TestingUy/videos"><img src="assets/youtube.png" width="20" alt="YouTube"></a> <a href="https://www.linkedin.com/company/testinguy/"><img src="assets/linkedin.png" width="20" alt="LinkedIn"></a> | <img src="assets/es.png" width="20" alt="ES"> |
+| Guillermo Marchebout | <a href="https://x.com/marchebout90"><img src="assets/twitter.png" width="20" alt="X"></a> <a href="https://www.youtube.com/channel/UCxeIAbR_YnUqB09qcApkofg"><img src="assets/youtube.png" width="20" alt="YouTube"></a> | <img src="assets/es.png" width="20" alt="ES"> |
 
 <a name="Paginas-Blog-Informativos"></a>
-# Paginas & Blogs - Websites and blogs ![Blogs](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/blog.png "Blogs")
+# Paginas & Blogs - Websites and blogs <img src="assets/blog.png" width="32" alt="Blogs">
 
 
 | Nombre                                                                                                               | Idioma  |
 | -------------------------------------------------------------------------------------------------------------------- | ------- |
-| [Federico-toledo.com](https://www.federico-toledo.com/category/blog/ "Federico-toledo.com")                        | ![es] |
-| [Nadiacavalleri.com.ar](https://nadiacavalleri.com.ar/blog/ "Nadiacavalleri.com.ar")                               | ![es] |
-| [Freerangetesters.com](https://www.freerangetesters.com/blog "freerangetesters.com")                               | ![es] |
-| [Testingbaires.com](https://testingbaires.com/blog/ "testingbaires.com")                                           | ![es] |
-| [QAlovers.com](https://www.qalovers.com/search?updated-max=max-results=6 "QAlovers.com")                           | ![es] |
-| [CL.abstracta.us](https://cl.abstracta.us/blog/ "cl.abstracta.us")                                                 | ![es] |
-| [Unaqaenapuros.wordpress.com](https://unaqaenapuros.wordpress.com/ "unaqaenapuros.wordpress.com")                  | ![es] |
-| [Alexanderandrade.net](https://alexanderandrade.net/blog/#.Ydhg8WjMLIU "alexanderandrade.net")                     | ![es] |
-| [Aftertest.es](https://www.aftertest.es/ "aftertest.es")                                                           | ![es] |
-| [Jmeterenespanol.org](https://jmeterenespanol.org/blog/ "jmeterenespanol.org")                                     | ![es] |
-| [QA.rocks](https://qa.rocks/ "qa.rocks")                                                                           | ![es] |
-| [QAjungle.com](https://qajungle.com/ "qajungle.com")                                                               | ![es] |
-| [Elblogdesanti.com](https://elblogdesanti.com/ciencia-y-tecnologia/testing-automatizado/ "elblogdesanti.com")      | ![es] |
-| [Elminimoviable.es](https://elminimoviable.es/ "elminimoviable.es")                                                | ![es] |
-| [Blog.winstoncastillo.com](https://blog.winstoncastillo.com/ "blog.winstoncastillo.com")                           | ![es] |
-| [Testing-tips-by-alfred-tejeda](https://testing-tips-by-alfred-tejeda.super.site/ "testing-tips-by-alfred-tejeda") | ![es] |
-| [OlgaCarreras](https://olgacarreras.blogspot.com/ "OlgaCarreras")                                                  | ![es] |
-| [QAnews](https://qanewsblog.com/ "QAnews")                                                                         | ![es] |
-| [Diario-de-QA](https://www.diariodeqa.com/ "www.diariodeqa.com")                                                                         | ![es] |
-| [Ministryoftesting.com](https://www.ministryoftesting.com/dojo "ministryoftesting.com")                            | ![en] |
-| [Testguild.com](https://testguild.com/ "testguild.com")                                                            | ![en] |
-| [Ek121268](https://ek121268.medium.com/)                                                                           | ![en] |
-| [ContinuosTesting](https://continuoustesting.dev/ "ContinuosTesting")                                              | ![en] |
-| [Satisfice](https://www.satisfice.com/blog/ "Satisfice")                                                           | ![en] |
-| [SoftwareTester](https://www.softwaretester.blog/ "SoftwareTester")                                                | ![en] |
-| [AutomationPanda](https://automationpanda.com/ "AutomationPanda")                                                  | ![en] |
-| [Guru99](https://www.guru99.com/software-testing.html "Guru99")                                                    | ![en] |
-| [AngieJones](https://angiejones.tech/ "AngieJones")                                                                | ![en] |
-| [AppliTools](https://applitools.com/blog/ "AppliTools")                                                            | ![en] |
-| [QABlog](https://qablog.practitest.com/ "QABlog")                                                                  | ![en] |
-| [Rainforest](https://www.rainforestqa.com/blog "RainForest")                                                       | ![en] |
-| [Blog-apptim](https://blog.apptim.com/ "Blog-apptim")                                                              | ![en] |
-| [TestandCode](https://testandcode.com/ "TestandCode")                                                              | ![en] |
-| [GlobalAPPTesting](https://www.globalapptesting.com/blog "GlobalAPPTesting")                                       | ![en] |
-| [Naveenautomationlabs](https://naveenautomationlabs.com/ "naveenautomationlabs")                                   | ![en] |
-| [Learn-Automation](https://learn-automation.com/ "Learn-Automation")                                               | ![en] |
-| [Blog-TestProject](https://blog.testproject.io/ "Blog-TestProject")                                                | ![en] |
-| [Softwaretestingmaterial](https://www.softwaretestingmaterial.com/ "softwaretestingmaterial")                      | ![en] |
-| [ToolsQA](https://toolsqa.com/ "ToolsQA")                                                                          | ![en] |
-| [lambdaTest](https://www.lambdatest.com/blog/ "lambdaTest")                                                        | ![en] |
+| [Federico-toledo.com](https://www.federico-toledo.com/category/blog/ "Federico-toledo.com")                        | <img src="assets/es.png" width="20" alt="ES"> |
+| [Nadiacavalleri.com.ar](https://nadiacavalleri.com.ar/blog/ "Nadiacavalleri.com.ar")                               | <img src="assets/es.png" width="20" alt="ES"> |
+| [Freerangetesters.com](https://www.freerangetesters.com/ "freerangetesters.com")                               | <img src="assets/es.png" width="20" alt="ES"> |
+| [Testingbaires.com](https://testingbaires.com/ "testingbaires.com")                                           | <img src="assets/es.png" width="20" alt="ES"> |
+| [CL.abstracta.us](https://cl.abstracta.us/blog/ "cl.abstracta.us")                                                 | <img src="assets/es.png" width="20" alt="ES"> |
+| [Unaqaenapuros.wordpress.com](https://unaqaenapuros.wordpress.com/ "unaqaenapuros.wordpress.com")                  | <img src="assets/es.png" width="20" alt="ES"> |
+| [Jmeterenespanol.org](https://jmeterenespanol.org/blog/ "jmeterenespanol.org")                                     | <img src="assets/es.png" width="20" alt="ES"> |
+| [Elminimoviable.es](https://elminimoviable.es/ "elminimoviable.es")                                                | <img src="assets/es.png" width="20" alt="ES"> |
+| [Blog.winstoncastillo.com](https://blog.winstoncastillo.com/ "blog.winstoncastillo.com")                           | <img src="assets/es.png" width="20" alt="ES"> |
+| [OlgaCarreras](https://olgacarreras.blogspot.com/ "OlgaCarreras")                                                  | <img src="assets/es.png" width="20" alt="ES"> |
+| [Diario-de-QA](https://www.diariodeqa.com/ "www.diariodeqa.com")                                                                         | <img src="assets/es.png" width="20" alt="ES"> |
+| [Ministryoftesting.com](https://www.ministryoftesting.com/dojo "ministryoftesting.com")                            | <img src="assets/en.png" width="20" alt="EN"> |
+| [Testguild.com](https://testguild.com/ "testguild.com")                                                            | <img src="assets/en.png" width="20" alt="EN"> |
+| [Ek121268](https://ek121268.medium.com/)                                                                           | <img src="assets/en.png" width="20" alt="EN"> |
+| [ContinuosTesting](https://continuoustesting.dev/ "ContinuosTesting")                                              | <img src="assets/en.png" width="20" alt="EN"> |
+| [Satisfice](https://www.satisfice.com/blog/ "Satisfice")                                                           | <img src="assets/en.png" width="20" alt="EN"> |
+| [SoftwareTester](https://www.softwaretester.blog/ "SoftwareTester")                                                | <img src="assets/en.png" width="20" alt="EN"> |
+| [AutomationPanda](https://automationpanda.com/ "AutomationPanda")                                                  | <img src="assets/en.png" width="20" alt="EN"> |
+| [Guru99](https://www.guru99.com/software-testing.html "Guru99")                                                    | <img src="assets/en.png" width="20" alt="EN"> |
+| [AngieJones](https://angiejones.tech/ "AngieJones")                                                                | <img src="assets/en.png" width="20" alt="EN"> |
+| [AppliTools](https://applitools.com/blog/ "AppliTools")                                                            | <img src="assets/en.png" width="20" alt="EN"> |
+| [QABlog](https://qablog.practitest.com/ "QABlog")                                                                  | <img src="assets/en.png" width="20" alt="EN"> |
+| [TestandCode](https://testandcode.com/ "TestandCode")                                                              | <img src="assets/en.png" width="20" alt="EN"> |
+| [GlobalAPPTesting](https://www.globalapptesting.com/blog "GlobalAPPTesting")                                       | <img src="assets/en.png" width="20" alt="EN"> |
+| [Naveenautomationlabs](https://naveenautomationlabs.com/ "naveenautomationlabs")                                   | <img src="assets/en.png" width="20" alt="EN"> |
+| [Learn-Automation](https://learn-automation.com/ "Learn-Automation")                                               | <img src="assets/en.png" width="20" alt="EN"> |
+| [Softwaretestingmaterial](https://www.softwaretestingmaterial.com/ "softwaretestingmaterial")                      | <img src="assets/en.png" width="20" alt="EN"> |
+| [ToolsQA](https://toolsqa.com/ "ToolsQA")                                                                          | <img src="assets/en.png" width="20" alt="EN"> |
+| [lambdaTest](https://www.lambdatest.com/blog/ "lambdaTest")                                                        | <img src="assets/en.png" width="20" alt="EN"> |
 
 
 
 <a name="Libros"></a>
-# Libros - Books ![Libros](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/libros.png "Libros-icon")
+# Libros - Books <img src="assets/libros.png" width="32" alt="Libros">
 
 #### ESP
 
@@ -212,57 +204,56 @@ ESP & ENG | ![es] | ![en]
 - [Practical Software Testing – Manual Testing Help eBook Version 2.0](https://www.softwaretestinghelp.com/practical-software-testing-new-free-ebook-download/ "Practical Software Testing – Manual Testing Help eBook Version 2.0")
 
 <a name="Podcast"></a>
-# Podcast ![Podcast](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/podcast.png "Podcast")
+# Podcast <img src="assets/podcast.png" width="32" alt="Podcast">
 
 
 | Nombre                                                                                                                                                     | Idioma  |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| [La Escuela del Testing](https://www.laescueladeltesting.com/podcast "La Escuela del Testing")                                                           | ![es] |
-| [PerfBytes](https://www.spreaker.com/show/perfbytes-esp "PerfBytes")                                                                                     | ![es] |
-| [QAFE Talks:](https://open.spotify.com/show/1SZSBczwlq7jqDYr1UQYmm "QAFE Talks:")                                                                        | ![es] |
-| [Testers por el mundo:](https://open.spotify.com/show/6iKsfKfotb73t7jYCpygst?si=1de643ceaec842a0&nd=1 "Testers por el mundo:")                           | ![es] |
-| [Ministry of Testing](https://www.ministryoftesting.com/dojo/podcasts "Ministry of Testing")                                                             | ![en] |
-| [Softwaretestingpodcast](https://www.softwaretestingpodcast.com/ "Softwaretestingpodcast")                                                               | ![en] |
-| [Quality Sense Podcast (Federico Toledo, Abstracta)](https://abstracta.us/software-testing-podcast "Quality Sense Podcast (Federico Toledo, Abstracta)") | ![en] |
-| [TestGuild](https://testguild.com/podcasts/ "TestGuild")                                                                                                 | ![en] |
-| [Testingpeers](https://testingpeers.com/ "Testingpeers")                                                                                                 | ![en] |
-| [AB Testing](https://open.spotify.com/show/1CrWfV0KNH9HevtsFut1iI "AB Testing")                                                                          | ![en] |
+| [La Escuela del Testing](https://www.laescueladeltesting.com/podcast "La Escuela del Testing")                                                           | <img src="assets/es.png" width="20" alt="ES"> |
+| [PerfBytes](https://www.spreaker.com/show/perfbytes-esp "PerfBytes")                                                                                     | <img src="assets/es.png" width="20" alt="ES"> |
+| [QAFE Talks:](https://open.spotify.com/show/1SZSBczwlq7jqDYr1UQYmm "QAFE Talks:")                                                                        | <img src="assets/es.png" width="20" alt="ES"> |
+| [Testers por el mundo:](https://open.spotify.com/show/6iKsfKfotb73t7jYCpygst?si=1de643ceaec842a0&nd=1 "Testers por el mundo:")                           | <img src="assets/es.png" width="20" alt="ES"> |
+| [Ministry of Testing](https://www.ministryoftesting.com/dojo/podcasts "Ministry of Testing")                                                             | <img src="assets/en.png" width="20" alt="EN"> |
+| [Softwaretestingpodcast](https://www.softwaretestingpodcast.com/ "Softwaretestingpodcast")                                                               | <img src="assets/en.png" width="20" alt="EN"> |
+| [Quality Sense Podcast (Federico Toledo, Abstracta)](https://abstracta.us/software-testing-podcast "Quality Sense Podcast (Federico Toledo, Abstracta)") | <img src="assets/en.png" width="20" alt="EN"> |
+| [TestGuild](https://testguild.com/podcasts/ "TestGuild")                                                                                                 | <img src="assets/en.png" width="20" alt="EN"> |
+| [Testingpeers](https://testingpeers.com/ "Testingpeers")                                                                                                 | <img src="assets/en.png" width="20" alt="EN"> |
+| [AB Testing](https://open.spotify.com/show/1CrWfV0KNH9HevtsFut1iI "AB Testing")                                                                          | <img src="assets/en.png" width="20" alt="EN"> |
 
 <a name="Slack"></a>
-# Slack ![Slack](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/slack.png "Slack")
+# Slack <img src="assets/slack.png" width="32" alt="Slack">
 
 | Nombre                                                                                                                                | Idioma  |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| [UNDER-TEST](https://join.slack.com/t/under--test/shared\_invite/zt-meihwyk0-hNDdioGXUvQewyJkzoJWlw "\[UNDER-TEST\]")               | ![es] |
-| [TESTINGAR](https://webtask.it.auth0.com/api/run/wt-ignacio\_esmite-auth0\_com-0/testingar-signup?webtask\_no\_cache=1 "TESTINGAR") | ![es] |
-| [UPEX](https://upexqa.slack.com/join/shared\_invite/zt-w30bb0bm-cd2omEBFDD0sO9NY3BQ4tQ "\[UPEX\]")                                  | ![es] |
-| [MinistryOfTesting](https://www.ministryoftesting.com/slack\_invite "MinistryOfTesting")                                            | ![en] |
-| [TAU](https://testautomationu.slack.com/signup#/domain-signup "TAU")                                                                | ![en] |
+| [UNDER-TEST](https://join.slack.com/t/under--test/shared\_invite/zt-meihwyk0-hNDdioGXUvQewyJkzoJWlw "\[UNDER-TEST\]")               | <img src="assets/es.png" width="20" alt="ES"> |
+| [UPEX](https://upexqa.slack.com/join/shared\_invite/zt-w30bb0bm-cd2omEBFDD0sO9NY3BQ4tQ "\[UPEX\]")                                  | <img src="assets/es.png" width="20" alt="ES"> |
+| [MinistryOfTesting](https://www.ministryoftesting.com/slack\_invite "MinistryOfTesting")                                            | <img src="assets/en.png" width="20" alt="EN"> |
+| [TAU](https://testautomationu.slack.com/signup#/domain-signup "TAU")                                                                | <img src="assets/en.png" width="20" alt="EN"> |
 
 <a name="Discord"></a>
-# Discord ![Discord](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/discord.png "Discord")
+# Discord <img src="assets/discord.png" width="32" alt="Discord">
 
 | Nombre                                                                                                               | Idioma  |
 | -------------------------------------------------------------------------------------------------------------------- | ------- |
-| [Test Automation - Charly Automatiza](https://discord.com/invite/wwM9GwxmRZ "Test Automation - Charly Automatiza") | ![es] |
-| [ Free Range Testers](https://discord.gg/FQm7kuzqrj " Free Range Testers")                                         | ![es] |
+| [Test Automation - Charly Automatiza](https://discord.com/invite/wwM9GwxmRZ "Test Automation - Charly Automatiza") | <img src="assets/es.png" width="20" alt="ES"> |
+| [ Free Range Testers](https://discord.gg/FQm7kuzqrj " Free Range Testers")                                         | <img src="assets/es.png" width="20" alt="ES"> |
 
 
 <a name="Talks-Webinars"></a>
-# Talks & Webinars ![Webinar](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/webinars.png "Webinar")
+# Talks & Webinars <img src="assets/webinars.png" width="32" alt="Webinar">
 
 | Nombre                                                                                                                                                                      | Idioma  |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| [Test Talks](https://vimeo.com/showcase/5479902 "Test Talks")                                                                                                             | ![es] |
-| [Mendoza Testing Day ](https://www.youtube.com/channel/UCBoEIY6cBx3g4uCvJchoDYA/videos "Mendoza Testing Day ")                                                            | ![es] |
-| [Testing CR](https://www.youtube.com/channel/UC6STAETOFgTtd3i4FRbYsHw/videos "Testing CR")                                                                                | ![es] |
-| [QA-ctions](https://www.youtube.com/channel/UC5NOWNyEu-OczYrGWQ0i8nw/videos "QA-ctions")                                                                                  | ![es] |
-| [Open Lecture by James Bach on Software Testing](https://www.youtube.com/watch?v=ILkT\_HV9DVU "Open Lecture by James Bach on Software Testing")                           | ![en] |
-| [Let's test with James Bach: Episode 7 - Slack Notifications](https://www.youtube.com/watch?v=87Wle\_VLyJ8 "Let's test with James Bach: Episode 7 - Slack Notifications") | ![en] |
-| [Introduction to Rapid Software Testing Course - James Bach](https://www.youtube.com/watch?v=xaqagFHNF3A "Introduction to Rapid Software Testing Course")                 | ![en] |
+| [Test Talks](https://vimeo.com/showcase/5479902 "Test Talks")                                                                                                             | <img src="assets/es.png" width="20" alt="ES"> |
+| [Mendoza Testing Day ](https://www.youtube.com/channel/UCBoEIY6cBx3g4uCvJchoDYA/videos "Mendoza Testing Day ")                                                            | <img src="assets/es.png" width="20" alt="ES"> |
+| [Testing CR](https://www.youtube.com/channel/UC6STAETOFgTtd3i4FRbYsHw/videos "Testing CR")                                                                                | <img src="assets/es.png" width="20" alt="ES"> |
+| [QA-ctions](https://www.youtube.com/channel/UC5NOWNyEu-OczYrGWQ0i8nw/videos "QA-ctions")                                                                                  | <img src="assets/es.png" width="20" alt="ES"> |
+| [Open Lecture by James Bach on Software Testing](https://www.youtube.com/watch?v=ILkT\_HV9DVU "Open Lecture by James Bach on Software Testing")                           | <img src="assets/en.png" width="20" alt="EN"> |
+| [Let's test with James Bach: Episode 7 - Slack Notifications](https://www.youtube.com/watch?v=87Wle\_VLyJ8 "Let's test with James Bach: Episode 7 - Slack Notifications") | <img src="assets/en.png" width="20" alt="EN"> |
+| [Introduction to Rapid Software Testing Course - James Bach](https://www.youtube.com/watch?v=xaqagFHNF3A "Introduction to Rapid Software Testing Course")                 | <img src="assets/en.png" width="20" alt="EN"> |
 
 <a name="Paginas-para-practicar"></a>
-# Material para practicar -  Material to practice ![paginas-practicar](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/paginas-practicar.png "paginas-practicar")
+# Material para practicar -  Material to practice <img src="assets/paginas-practicar.png" width="32" alt="paginas-practicar">
 
 #### ESP
 
@@ -280,7 +271,7 @@ ESP & ENG | ![es] | ![en]
 
 - `API Testing`
 
-## Security ![Security](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/security.png "Security")
+## Security <img src="assets/security.png" width="32" alt="Security">
 
 - [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/ "OWASP Juice Shop")
 Aplicación web moderna que está llena de vulnerabilidades y desafíos. Se puede ejecutar localmente a través de docker.
@@ -299,7 +290,7 @@ Colección de guías y desafíos para practicar habilidades de ciberseguridad a 
 
 - [VAmPI The Vulnerable API (Based on OpenAPI 3)](https://github.com/erev0s/VAmPI "VAmPI The Vulnerable API (Based on OpenAPI 3)")
 
-## Mobile Testing ![Mobile](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/mobile.png "Mobile")
+## Mobile Testing <img src="assets/mobile.png" width="32" alt="Mobile">
 
 - [(DVIA) Damn Vulnerable iOS App](https://damnvulnerableiosapp.com/ "(DVIA) Damn Vulnerable iOS App")
 DVIA es una aplicación de iOS que es muy vulnerable. Su objetivo principal es proporcionar una plataforma a los entusiastas/profesionales de la seguridad móvil.
@@ -307,7 +298,7 @@ DVIA es una aplicación de iOS que es muy vulnerable. Su objetivo principal es p
 - [SauceLabs Sample Apps](https://github.com/saucelabs/sample-app-mobile "SauceLabs Sample Apps")
 Repositorio de Github que contiene aplicaciones móviles que se pueden usar para la práctica de automatización.
 
-## Web Testing ![Web-Testing](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/web-automation.png "Web-Testing")
+## Web Testing <img src="assets/web-automation.png" width="32" alt="Web-Testing">
 
 - [Automation Exercise](https://www.automationexercise.com/ "Automation Exercise")
 Sitio web con API backend y ejemplos de casos de prueba para practicar la automatización.
@@ -324,13 +315,9 @@ Colección de acertijos simples que fomentan las pruebas exploratorias.
 - [Sunny Meadows Bed & Breakfast ](https://automationintesting.online/#/ "Sunny Meadows Bed & Breakfast ")
 Aplicación web moderna con interfaz de reacción / backend api.
 
-- [WebSocket Echo](https://socketsbay.com/test-websockets "WebSocket Echo")
-Página de demostración de websockets para explorar cómo funcionan los websockets.
 
 - [Todo List W/Bugs](http://todolist.james.am/#/ "Todo List W/Bugs")
 
-- [Test Address Book](http://a.testaddressbook.com/ "Test Address Book")
-Aplicación de libreta de direcciones para practicar las pruebas.
 
 - [Parabank](https://parabank.parasoft.com/parabank/admin.htm "Parabank")
 Web de prueba del banco para explorar servicios web SOAP, WSDL, WADL.
@@ -349,30 +336,24 @@ Demo open source de un  E-commerce.
 - [Todo MVC full list](https://todomvc.com/ "Todo MVC")
 Helping you select an MV* framework.
 
-## Performance Testing ![Performance](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/performance.png "Performance")
+## Performance Testing <img src="assets/performance.png" width="32" alt="Performance">
 
 - [Simple Travel Agency](https://blazedemo.com/index.php "Simple Travel Agency")
 Sitio de demostración de BlazeMeter para pruebas de rendimiento.
 
-- [Pet Store Web ](https://petstore.octoperf.com/actions/Catalog.action "Pet Store Web ")
+- [Pet Store Web ](https://petstore.octoperf.com/ "Pet Store Web ")
 Tienda de mascotas para pruebas de rendimiento.
 
-- [Computer Database](https://computer-database.gatling.io/computers "Computer Database")
-Sitio simple para usar en las pruebas de rendimiento.
 
-## Test Automation ![Test-automation](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/test-automation.png "Test-automation")
+## Test Automation <img src="assets/test-automation.png" width="32" alt="Test-automation">
 
 - [QA Automation Practice](https://qa-automation-practice.netlify.app/ "QA Automation Practice")
 App que tiene HTML y REST API endpoints para practicar.
 
-- [Selenium Testing Tasks](http://timvroom.com/selenium/playground/ "Selenium Testing Tasks")
-Una página web interactiva con 17 tareas de prueba para practicar las habilidades de automatización de pruebas.
 
 - [Basic Calculator ](https://testsheepnz.github.io/BasicCalculator.html "Basic Calculator ")
 Calculadora con la que puede interactuar fácilmente para ejercer la cobertura de prueba, ¿Pueden sus pruebas automatizadas encontrarlos todos?.
 
-- [Shop Demo QA](https://shop.demoqa.com/ "Shop Demo QA")
-Online shopping.
 
 - [Automation Practice](http://automationpractice.com/index.php "Automation Practice")
 Online shopping.
@@ -401,7 +382,7 @@ impulsado por boozang, ejercicios únicos para poner a prueba tus habilidades de
 - [LetCode.in ](https://letcode.in/test "LetCode.in ")
 Muchos ejemplos de elementos para la práctica de automatización de pruebas E2E.
 
-## API Testing ![Api-testing](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/api-testing.png "Api-testing")
+## API Testing <img src="assets/api-testing.png" width="32" alt="Api-testing">
 
 - [Restful-Booker](https://restful-booker.herokuapp.com/ "Restful-Booker")
 API que emula la reserva de una habitación, con autenticación y buena documentación.
@@ -430,8 +411,6 @@ Servicio simple de solicitud y respuesta HTTP.
 - [JSON Placeholder](https://jsonplaceholder.typicode.com/ "JSON Placeholder")
 API para pruebas y prototipos.
 
-- [TempAPI](https://tempapi.proj.me/ "TempAPI")
-Cree su propia API personalizada de corta duración.
 
 - [randomuser.me](https://randomuser.me/ "randomuser.me")
 API que genera datos de usuario aleatorios.
@@ -439,8 +418,8 @@ API que genera datos de usuario aleatorios.
 - [Pokemon API](https://pokeapi.co/ "Pokemon API")
 Restful API útil para explorar o agregar comprobaciones automáticas.
 
-- [Formula One API](https://ergast.com/mrd/ "Formula One API")
-API proporciona datos para la serie de Fórmula Uno desde 1950.
+- [Jolpica F1 API](https://github.com/jolpica/jolpica-f1 "Jolpica F1 API")
+Datos de Fórmula 1 desde 1950. Reemplazo compatible de la antigua Ergast API, que cerró a fines de 2024.
 
 - [Marvel API ](https://developer.marvel.com/docs "Marvel API ")
 API con acceso a personajes y cómics de Marvel, deberá registrarse para obtener una clave de API.
@@ -448,12 +427,12 @@ API con acceso a personajes y cómics de Marvel, deberá registrarse para obtene
 - [RestCountries.com](https://restcountries.com/ "RestCountries.com")
 Una API con países y su información.
 
-- [API NASA](api.nasa.gov "API NASA")
+- [API NASA](https://api.nasa.gov/ "API NASA")
+APIs públicas de la NASA (imágenes, asteroides, clima espacial). Requiere una API key gratuita.
 
-- [Simple Book](https://simple-books-api.glitch.me "Simple Book")
 
 <a name="Roadmap-QA"></a>
-# Roadmap ![Roadmap](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/roadmap.png "Roadmap")
+# Roadmap <img src="assets/roadmap.png" width="32" alt="Roadmap">
 
 #### ESP
 
@@ -475,12 +454,47 @@ Una API con países y su información.
 
 ### Roadmap
 
-![QA Engineer Road Map 2022](https://i.imgur.com/DAJ0hsw.png)
+- [QA Engineer Roadmap - roadmap.sh](https://roadmap.sh/qa "QA Engineer Roadmap")
+Roadmap interactivo y mantenido por la comunidad: fundamentos, automatización, API, performance, seguridad, CI/CD. Se actualiza todos los años, a diferencia de una imagen fija.
+
+- [QA Projects - roadmap.sh](https://roadmap.sh/qa/projects "QA Projects")
+Ideas de proyectos para practicar, de principiante a avanzado. Ideal para armar portfolio.
+
+---------------------------
+
+<a name="IA-Testing"></a>
+# IA aplicada al Testing - AI for Testing 🤖
+
+#### ESP
+
+La IA cambió el día a día de QA en dos direcciones: **usar IA para testear** (agentes que generan y reparan tests) y **testear sistemas que usan IA** (evaluar respuestas de LLMs, que no son deterministas).
+
+### Usar IA para testear
+
+- [Playwright Test Agents](https://playwright.dev/docs/test-agents "Playwright Test Agents")
+Tres agentes oficiales de Playwright: **planner** (explora la app y escribe un plan en Markdown), **generator** (convierte el plan en tests) y **healer** (corre los tests y repara los que fallan). Se inicializan con `npx playwright init-agents`.
+
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp "Playwright MCP")
+Servidor MCP oficial de Microsoft que le da un navegador real a un asistente de IA (Claude, Copilot, etc.), usando el árbol de accesibilidad en lugar de capturas de pantalla.
+
+- [Playwright CLI](https://github.com/microsoft/playwright-cli "Playwright CLI")
+Alternativa al MCP pensada para agentes de código: misma automatización, menos tokens.
+
+### Testear aplicaciones con IA (LLMs)
+
+- [Promptfoo](https://github.com/promptfoo/promptfoo "Promptfoo")
+Evaluación de prompts y red teaming con configuración en YAML. Se integra fácil en CI.
+
+- [DeepEval](https://github.com/confident-ai/deepeval "DeepEval")
+"Pytest para LLMs": métricas como alucinación, relevancia y fidelidad escritas como tests unitarios en Python.
+
+- [Ragas](https://github.com/explodinggradients/ragas "Ragas")
+Especializado en evaluar sistemas RAG (búsqueda + generación): precisión y recall del contexto, fidelidad de la respuesta.
 
 ---------------------------
 
 <a name="Herramientas"></a>
-# Herramientas - Tools ![Herramientas](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/herramientas.png "Herramientas")
+# Herramientas - Tools <img src="assets/herramientas.png" width="32" alt="Herramientas">
 
 #### ESP
 
@@ -500,54 +514,68 @@ Una API con países y su información.
 
 - [`k6`](https://github.com/grafana/awesome-k6#readme "k6") - Solución de prueba de carga y supervisión del rendimiento centrada en el desarrollador y de código abierto.
 
-- [`Playwright`](https://github.com/mxschmitt/awesome-playwright#readme "Playwright") - Biblioteca Node.js para automatizar Chromium, Firefox y WebKit con una única API.
+- [`Playwright`](https://github.com/mxschmitt/awesome-playwright#readme "Playwright") - Framework para automatizar Chromium, Firefox y WebKit con una única API, disponible en TypeScript/JavaScript, Python, Java y .NET.
 
 - [`Gatling`](https://github.com/aliesbelik/awesome-gatling#readme "Gatling") - Framework de rendimiento y carga de código abierto basado en Scala, Akka y Netty.
 
+### Herramientas modernas que vale la pena conocer
+
+- [`Bruno`](https://www.usebruno.com/ "Bruno") - Cliente de API open source que guarda las colecciones como archivos de texto en tu repo. Se versiona con Git y se revisa en PRs, sin depender de la nube.
+
+- [`Pact`](https://docs.pact.io/ "Pact") - Contract testing: verifica que consumidor y proveedor de una API sigan de acuerdo sin levantar todo el sistema.
+
+- [`Testcontainers`](https://testcontainers.com/ "Testcontainers") - Levanta dependencias reales (bases de datos, colas, etc.) en contenedores descartables para tests de integración.
+
+- [`Maestro`](https://github.com/mobile-dev-inc/maestro "Maestro") - Testing E2E de apps mobile (y web) con flujos en YAML, tolerante a la inestabilidad típica de los dispositivos.
+
+- [`axe-core`](https://github.com/dequelabs/axe-core "axe-core") - Motor de testing de accesibilidad (WCAG). Se integra con Playwright, Cypress, Selenium y WebdriverIO.
+
+- [`Accesibilidad con Playwright`](https://playwright.dev/docs/accessibility-testing "Accesibilidad con Playwright") - Guía oficial para correr chequeos de accesibilidad con axe dentro de tus tests E2E.
+
 <a name="Cursos-Gratuitos"></a>
-# Cursos &  Tutoriales Gratuitos - Free courses and tutorials ![Curso-Icon](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/curso-gratuito.png "Curso-Icon")
+# Cursos &  Tutoriales Gratuitos - Free courses and tutorials <img src="assets/curso-gratuito.png" width="32" alt="Curso-Icon">
 
 
 
 | Manual                                                                                                                                                       | Idioma  |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| [Curso: API al Grano](https://www.youtube.com/watch?v=OFnXHvK2A0I&list=PLLYWsphuMYKvII5bbgZKbSHLQzg2\_MrK0 "Curso: API al Grano")                          | ![es] |
-| [Curso: Documentacion en Testing](https://www.youtube.com/watch?v=laawNIdX9js&list=PLWkxwEHYPPt0SNGj4h-FCMm5VZYCYhPT9 "- Curso: Documentacion en Testing") | ![es] |
-| [Curso: SQL](https://www.youtube.com/playlist?list=PLD7eg3qMJCTGGAeI8uleZW0S1dIPpf83O "Curso de SQL")                                                      | ![es] |
-| [Curso: Basico de T-SQL](https://www.youtube.com/playlist?list=PLvvCS7ui1Q64ZMPk27cK9IMwjtGlGxUuS "Curso Basico de T-SQL")                                 | ![es] |
-| [Curso: Jira](https://www.youtube.com/watch?v=qu5A7KUuuMA&list=PLLYWsphuMYKsE9rW\_NDwmEoEYnfi99LdO "Curso: Jira")                                          | ![es] |
-| [Curso: Jira para Testers](https://www.youtube.com/watch?v=LeRxpTy-eNU&list=PLqjBJxfhRo93j22-HMybkUriF86hPhyQp "Curso: Jira")                              | ![es] |
-| [Curso: Testing Manual](https://www.youtube.com/watch?v=9zXC5fz3QtA&list=PLqjBJxfhRo93lBtxw4wiGN5HTNNstdNfT "Curso de Testing Manual")                     | ![es] |
-| [ISTQB - Foundation Level](https://www.youtube.com/playlist?list=PL2TAY4y5YTPX7Vi8UuOMCOLe0b47T4qHe "ISTQB - Foundation level")                            | ![es] |
+| [Curso: API al Grano](https://www.youtube.com/watch?v=OFnXHvK2A0I&list=PLLYWsphuMYKvII5bbgZKbSHLQzg2\_MrK0 "Curso: API al Grano")                          | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Documentacion en Testing](https://www.youtube.com/watch?v=laawNIdX9js&list=PLWkxwEHYPPt0SNGj4h-FCMm5VZYCYhPT9 "- Curso: Documentacion en Testing") | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: SQL](https://www.youtube.com/playlist?list=PLD7eg3qMJCTGGAeI8uleZW0S1dIPpf83O "Curso de SQL")                                                      | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Basico de T-SQL](https://www.youtube.com/playlist?list=PLvvCS7ui1Q64ZMPk27cK9IMwjtGlGxUuS "Curso Basico de T-SQL")                                 | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Jira](https://www.youtube.com/watch?v=qu5A7KUuuMA&list=PLLYWsphuMYKsE9rW\_NDwmEoEYnfi99LdO "Curso: Jira")                                          | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Jira para Testers](https://www.youtube.com/watch?v=LeRxpTy-eNU&list=PLqjBJxfhRo93j22-HMybkUriF86hPhyQp "Curso: Jira")                              | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Testing Manual](https://www.youtube.com/watch?v=9zXC5fz3QtA&list=PLqjBJxfhRo93lBtxw4wiGN5HTNNstdNfT "Curso de Testing Manual")                     | <img src="assets/es.png" width="20" alt="ES"> |
+| [ISTQB - Foundation Level](https://www.youtube.com/playlist?list=PL2TAY4y5YTPX7Vi8UuOMCOLe0b47T4qHe "ISTQB - Foundation level")                            | <img src="assets/es.png" width="20" alt="ES"> |
 
 
 
 | Automation                                                                                                                                                         | Idioma  |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| [Curso: Automatizando API con Python](https://www.youtube.com/watch?v=6r2M1FEMauw&list=PLjM3-neCG6qzdWgTNCszZTBwVG7Ob75S- "Curso: Automatizando API con Python") | ![es] |
-|  [Tutorial: Appium + WebDriverIO](https://www.youtube.com/watch?v=rWada6\_2p6U "Tutorial: Appium + WebDriverIO")                                                 | ![es] |
-| [Curso: Cypress](https://www.youtube.com/watch?v=drzcQ3Tt1hU&list=PLjM3-neCG6qxbI9lGKq2i0Co4kkAPWI0a "Curso: Cypress")                                           | ![es] |
-| [Tutorial: Cypress: Web Testing desde 0](https://www.youtube.com/watch?v=IPn4Qo9GokE&t=3329s "Cypress: Web Testing desde 0")                                     | ![es] |
-| [Tutorial: Github  Actions: Desde 0](https://www.youtube.com/watch?v=cVfx7GWC-yk "Github  Actions: Desde 0")                                                    | ![es] |
-| [Curso: JMeter desde 0](https://www.youtube.com/watch?v=E2zwM8s7thY&list=PLWkxwEHYPPt2pHcsxG7MSmgt5Z5NlBq39 "Curso: Jmeter desde 0")                             | ![es] |
-| [Tutorial: Postman + Newman](https://www.youtube.com/watch?v=G3Y9LVbS8rY "Postman + Newman")                                                                    | ![es] |
-| [Tutorial: RestAssured: API Test](https://www.youtube.com/watch?v=gNTOF4Th7X0 "Tutorial: RestAssured: API Test")                                                 | ![es] |
-| [Curso: Selenium Con Python](https://www.youtube.com/watch?v=g0hiM8ZVPMg&list=PLjM3-neCG6qx4RFeq2X-TpWS\_tJTk1qZP "Curso de Selenium Con Python")                | ![es] |
-| [Curso: Selenium con Java](https://www.youtube.com/watch?v=sZJdlrV2sds&list=PLjM3-neCG6qwYzuAGvZrRnhJ2tt-4WiG4 "Curso: Selenium con Java")                       | ![es] |
-| [Curso: TestNG](https://www.youtube.com/watch?v=ziBk-qh6VjU&list=PLjM3-neCG6qzUz5uX8c\_L0AodhJdTn3Tp "Curso: TestNG")                                            | ![es] |
-| [Curso: UnitTest](https://www.youtube.com/watch?v=1UtkZHHOBWo&list=PLjM3-neCG6qzC-1vbOoEHMGT3kkhrnfCt "Curso: UnitTest")                                         | ![es] |
-| [Course Cypress](https://www.youtube.com/watch?v=uIX8nHBfo-o&list=PLYDwWPRvXB8-8LG2hZv25HO6C3w\_vezZb "Course Cypress:")                                         | ![en] |
-| [Course: Docker](https://www.youtube.com/watch?v=5I6AKxrCHBI&list=PLYDwWPRvXB8-XKYMt3BDOjyGgdwOwIubc "Course: Docker")                                           | ![en] |
-| [Course: Jenkins](https://www.youtube.com/watch?v=3Ax9bcj3OrM&list=PLYDwWPRvXB89p\_NxZJSjsldRR0vUdv3-g "Course: Jenkins")                                        | ![en] |
-| [Course: Postman](https://www.youtube.com/watch?v=imwPHA7bXDM&list=PLYDwWPRvXB8-3QhgZvW1xOE-T-I2W7iDx "Course: Postman")                                         | ![en] |
-| [Course: TestCafe](https://www.youtube.com/watch?v=wbJZd9CuVM4&list=PLYDwWPRvXB8\_TDgPmQyMNjN6gaI8yS7KQ "Course: TestCafe")                                      | ![en] |
-| [Multiple-Courses: TAU](https://testautomationu.applitools.com/ "Multiple-Courses: TAU")                                                                         | ![en] |
-| [Multiple-Courses: AutomationStepByStep](https://automationstepbystep.com/ "Multiple-Courses: AutomationStepByStep")                                             | ![en] |
+| [Curso: Automatizando API con Python](https://www.youtube.com/watch?v=6r2M1FEMauw&list=PLjM3-neCG6qzdWgTNCszZTBwVG7Ob75S- "Curso: Automatizando API con Python") | <img src="assets/es.png" width="20" alt="ES"> |
+|  [Tutorial: Appium + WebDriverIO](https://www.youtube.com/watch?v=rWada6\_2p6U "Tutorial: Appium + WebDriverIO")                                                 | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Cypress](https://www.youtube.com/watch?v=drzcQ3Tt1hU&list=PLjM3-neCG6qxbI9lGKq2i0Co4kkAPWI0a "Curso: Cypress")                                           | <img src="assets/es.png" width="20" alt="ES"> |
+| [Tutorial: Cypress: Web Testing desde 0](https://www.youtube.com/watch?v=IPn4Qo9GokE&t=3329s "Cypress: Web Testing desde 0")                                     | <img src="assets/es.png" width="20" alt="ES"> |
+| [Tutorial: Github  Actions: Desde 0](https://www.youtube.com/watch?v=cVfx7GWC-yk "Github  Actions: Desde 0")                                                    | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: JMeter desde 0](https://www.youtube.com/watch?v=E2zwM8s7thY&list=PLWkxwEHYPPt2pHcsxG7MSmgt5Z5NlBq39 "Curso: Jmeter desde 0")                             | <img src="assets/es.png" width="20" alt="ES"> |
+| [Tutorial: Postman + Newman](https://www.youtube.com/watch?v=G3Y9LVbS8rY "Postman + Newman")                                                                    | <img src="assets/es.png" width="20" alt="ES"> |
+| [Tutorial: RestAssured: API Test](https://www.youtube.com/watch?v=gNTOF4Th7X0 "Tutorial: RestAssured: API Test")                                                 | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Selenium Con Python](https://www.youtube.com/watch?v=g0hiM8ZVPMg&list=PLjM3-neCG6qx4RFeq2X-TpWS\_tJTk1qZP "Curso de Selenium Con Python")                | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: Selenium con Java](https://www.youtube.com/watch?v=sZJdlrV2sds&list=PLjM3-neCG6qwYzuAGvZrRnhJ2tt-4WiG4 "Curso: Selenium con Java")                       | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: TestNG](https://www.youtube.com/watch?v=ziBk-qh6VjU&list=PLjM3-neCG6qzUz5uX8c\_L0AodhJdTn3Tp "Curso: TestNG")                                            | <img src="assets/es.png" width="20" alt="ES"> |
+| [Curso: UnitTest](https://www.youtube.com/watch?v=1UtkZHHOBWo&list=PLjM3-neCG6qzC-1vbOoEHMGT3kkhrnfCt "Curso: UnitTest")                                         | <img src="assets/es.png" width="20" alt="ES"> |
+| [Course Cypress](https://www.youtube.com/watch?v=uIX8nHBfo-o&list=PLYDwWPRvXB8-8LG2hZv25HO6C3w\_vezZb "Course Cypress:")                                         | <img src="assets/en.png" width="20" alt="EN"> |
+| [Course: Docker](https://www.youtube.com/watch?v=5I6AKxrCHBI&list=PLYDwWPRvXB8-XKYMt3BDOjyGgdwOwIubc "Course: Docker")                                           | <img src="assets/en.png" width="20" alt="EN"> |
+| [Course: Jenkins](https://www.youtube.com/watch?v=3Ax9bcj3OrM&list=PLYDwWPRvXB89p\_NxZJSjsldRR0vUdv3-g "Course: Jenkins")                                        | <img src="assets/en.png" width="20" alt="EN"> |
+| [Course: Postman](https://www.youtube.com/watch?v=imwPHA7bXDM&list=PLYDwWPRvXB8-3QhgZvW1xOE-T-I2W7iDx "Course: Postman")                                         | <img src="assets/en.png" width="20" alt="EN"> |
+| [Course: TestCafe](https://www.youtube.com/watch?v=wbJZd9CuVM4&list=PLYDwWPRvXB8\_TDgPmQyMNjN6gaI8yS7KQ "Course: TestCafe")                                      | <img src="assets/en.png" width="20" alt="EN"> |
+| [Multiple-Courses: TAU](https://testautomationu.applitools.com/ "Multiple-Courses: TAU")                                                                         | <img src="assets/en.png" width="20" alt="EN"> |
+| [Multiple-Courses: AutomationStepByStep](https://automationstepbystep.com/ "Multiple-Courses: AutomationStepByStep")                                             | <img src="assets/en.png" width="20" alt="EN"> |
 
 
 
 <a name="Contribuir"></a>
-# Contribuir ![Github](https://github.com/Nicolopez603/recursos-testing/blob/main/assets/github.png "Github")
+# Contribuir <img src="assets/github.png" width="32" alt="Github">
 
 ### ¡Sus contribuciones son siempre bienvenidas!
 
@@ -579,7 +607,7 @@ Una API con países y su información.
 
 - Busque las sugerencias anteriores antes de hacer una nueva, ya que la suya puede ser un duplicado.
 
-- Asegúrese de que no hay URLs muertas en su presentación.
+- Asegúrese de que no hay URLs muertas en su presentación. Cada Pull Request corre un chequeo automático de links ([lychee](https://lychee.cli.rs/)); si falla, revisá el detalle en la pestaña *Checks*.
 
 - Revise la ortografía y la gramática.
 
@@ -609,21 +637,15 @@ Hecho con ❤️ para ustedes =)
 **Nico lopez**
 
 Contacto:
-- [Twitter](https://twitter.com/nicomlopez "Twitter")
+- [X](https://x.com/nicomlopez "X")
 - [Linkedin](https://www.linkedin.com/in/nicolas-lopez-qa/ "Linkedin")
 
 
 
 
 
-[twitter]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/twitter_icon-icons.com_66688.png?alt=media&token=f413e76a-08d4-4259-92e9-d1fa41d62ecd "Twitter"
 
-[youtube]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/1491580651-yumminkysocialmedia28_83061.png?alt=media&token=3cfbf587-9d88-4c55-ac42-3b0b32c6578f "Youtube"
 
-[twitch]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/twitch_icon_146123.png?alt=media&token=a1bd09c2-22ae-4b18-93de-55fe2aaab7f3 "Twitch"
 
-[linkedin]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/linkedin_icon-icons.com_65929.png?alt=media&token=5bdf302c-6710-4460-93b2-8221dec7e344 "Linkedin"
 
-[en]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/en-flag.png?alt=media&token=d2fb3718-7802-4b81-ac03-e94a8d9bed4e "English"
 
-[es]: https://firebasestorage.googleapis.com/v0/b/dev-com-cdc48.appspot.com/o/es-flag.png?alt=media&token=019f63c7-4c64-4f2a-8543-57c93275cd8f "Español"
