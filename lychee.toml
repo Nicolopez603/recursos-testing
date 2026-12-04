@@ -20,6 +20,4 @@ exclude = [
   '^https?://(www\.)?instagram\.com',
 ]
 
-# No chequear anclas internas del README (#seccion)
-include_fragments = false
 exclude_path = ["lychee", ".lycheecache"]
