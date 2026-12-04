@@ -13,9 +13,9 @@ Para definiciones formales, mirá el [glosario oficial de ISTQB](https://glossar
 
 | Español | English | Qué significa |
 | --- | --- | --- |
+| Ambiente / entorno de pruebas | Test environment | La infraestructura donde se ejecutan las pruebas (QA, staging, preproducción). |
 | Aserción | Assertion | La verificación dentro de un test que compara el resultado real con el esperado. Si no se cumple, el test falla. |
 | Automatización de pruebas | Test automation | Usar código o herramientas para ejecutar pruebas sin intervención manual. |
-| Ambiente / entorno de pruebas | Test environment | La infraestructura donde se ejecutan las pruebas (QA, staging, preproducción). |
 
 <a name="b"></a>
 ### B
