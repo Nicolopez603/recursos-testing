@@ -18,6 +18,8 @@ exclude = [
   '^https?://(www\.)?(x|twitter)\.com',
   '^https?://(www\.)?amazon\.',
   '^https?://(www\.)?instagram\.com',
+  # Sitio activo, pero su servidor HTTP/2 es incompatible con el cliente de lychee
+  '^https?://angiejones\.tech',
 ]
 
 exclude_path = ["lychee", ".lycheecache"]
