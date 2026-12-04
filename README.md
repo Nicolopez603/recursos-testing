@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Nicolopez603/recursos-testing/actions/workflows/links.yml"><img src="https://github.com/Nicolopez603/recursos-testing/actions/workflows/links.yml/badge.svg" alt="Chequeo de links"></a>
-  <a href="https://github.com/Nicolopez603/recursos-testing/stargazers"><img src="https://img.shields.io/github/stars/Nicolopez603/recursos-testing?style=flat&color=yellow" alt="Stars"></a>
+  <a href="https://github.com/Nicolopez603/recursos-testing"><img src="https://img.shields.io/github/stars/Nicolopez603/recursos-testing?style=flat&color=yellow" alt="Stars"></a>
   <a href="https://github.com/Nicolopez603/recursos-testing/commits/main"><img src="https://img.shields.io/github/last-commit/Nicolopez603/recursos-testing?label=%C3%BAltima%20actualizaci%C3%B3n" alt="Última actualización"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-bienvenidos-brightgreen" alt="PRs bienvenidos"></a>
 </p>
