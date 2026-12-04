@@ -1,0 +1,34 @@
+name: "🔗 Reportar un link roto o desactualizado"
+description: Avisá si un recurso dejó de funcionar, se mudó o quedó viejo.
+title: "[Link roto] "
+labels: ["links-rotos"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link con problemas
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: problema
+    attributes:
+      label: ¿Qué pasa?
+      options:
+        - No carga / da error
+        - Se mudó a otra dirección
+        - El contenido está desactualizado
+        - El proyecto fue abandonado o archivado
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: reemplazo
+    attributes:
+      label: Link nuevo o reemplazo (si lo conocés)
+      placeholder: "https://..."
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Detalle
+      description: Cualquier dato extra que ayude (mensaje de error, desde cuándo pasa, etc.).

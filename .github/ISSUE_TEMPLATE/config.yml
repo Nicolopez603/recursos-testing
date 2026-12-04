@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Guía para contribuir
+    url: https://github.com/Nicolopez603/recursos-testing/blob/main/CONTRIBUTING.md
+    about: Formato, criterios y cómo hacer un Pull Request.

@@ -1,0 +1,72 @@
+name: "➕ Proponer un recurso"
+description: Sugerí un curso, libro, herramienta, sitio para practicar o referente que falte en la lista.
+title: "[Recurso] "
+labels: ["nuevo-recurso"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por sumar! Antes de enviar, buscá en el README que el recurso no esté ya en la lista.
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del recurso
+      placeholder: "Ej.: Practice Software Testing"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Sin parámetros de tracking ni códigos de afiliado.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: seccion
+    attributes:
+      label: ¿En qué sección iría?
+      options:
+        - Fundamentos y certificaciones
+        - Cursos y tutoriales gratuitos
+        - Libros
+        - Material para practicar
+        - Herramientas
+        - IA aplicada al Testing
+        - Referentes
+        - Blogs y newsletters
+        - Podcasts
+        - Comunidades y eventos
+        - Talks y webinars
+        - Glosario
+        - Otra (explicala abajo)
+    validations:
+      required: true
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: Idioma
+      options:
+        - Español
+        - Inglés
+        - Ambos
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: ¿Para qué sirve y por qué lo recomendás?
+      description: Una o dos líneas. Esto se usa como descripción en la lista.
+    validations:
+      required: true
+  - type: checkboxes
+    id: criterios
+    attributes:
+      label: Criterios
+      options:
+        - label: Está activo y mantenido.
+          required: true
+        - label: Es gratuito o tiene una parte gratuita relevante (salvo libros).
+          required: true
+        - label: Lo busqué en el README y no está.
+          required: true

@@ -1,0 +1,45 @@
+name: Chequeo de links
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.md", ".lycheeignore", "lychee.toml", ".github/workflows/links.yml"]
+  pull_request:
+    paths: ["**.md", ".lycheeignore", "lychee.toml", ".github/workflows/links.yml"]
+  schedule:
+    # Todos los lunes a las 09:17 UTC (06:17 en Argentina)
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Restaurar cache de lychee
+        uses: actions/cache@v6
+        with:
+          path: .lycheecache
+          key: cache-lychee-${{ github.sha }}
+          restore-keys: cache-lychee-
+
+      - name: Chequear links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --cache --max-cache-age 1d "./**/*.md"
+          output: ./lychee/out.md
+          fail: ${{ github.event_name != 'schedule' }}
+
+      - name: Abrir issue si hay links rotos (chequeo semanal)
+        if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: "Links rotos detectados por el chequeo semanal"
+          content-filepath: ./lychee/out.md
+          labels: links-rotos, automatizado

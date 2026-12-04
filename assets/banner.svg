@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Recursos sobre Testing</title>
+  <desc id="d">Lista curada de recursos de testing y QA en español e inglés</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Lupa sobre un checklist -->
+  <g transform="translate(905 58)">
+    <rect x="0" y="0" width="190" height="190" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 45l12 12 22-24" stroke="#22c55e"/>
+      <path d="M28 95l12 12 22-24" stroke="#22c55e"/>
+      <path d="M30 135l28 28M58 135l-28 28" stroke="#f87171"/>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.35">
+      <rect x="80" y="40" width="80" height="10" rx="5"/>
+      <rect x="80" y="90" width="64" height="10" rx="5"/>
+      <rect x="80" y="144" width="72" height="10" rx="5"/>
+    </g>
+    <circle cx="150" cy="150" r="38" fill="#0f172a" fill-opacity="0.55" stroke="#38bdf8" stroke-width="9"/>
+    <path d="M178 178l32 32" stroke="#38bdf8" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <text x="70" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Recursos sobre Testing</text>
+  <text x="72" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Material curado de QA y testing · Español &amp; English</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    <rect x="72" y="208" width="112" height="34" rx="17" fill="#38bdf8" fill-opacity="0.18"/>
+    <text x="128" y="231" text-anchor="middle" fill="#7dd3fc">Manual</text>
+    <rect x="194" y="208" width="150" height="34" rx="17" fill="#22c55e" fill-opacity="0.18"/>
+    <text x="269" y="231" text-anchor="middle" fill="#86efac">Automation</text>
+    <rect x="354" y="208" width="88" height="34" rx="17" fill="#f59e0b" fill-opacity="0.18"/>
+    <text x="398" y="231" text-anchor="middle" fill="#fcd34d">API</text>
+    <rect x="452" y="208" width="150" height="34" rx="17" fill="#a78bfa" fill-opacity="0.2"/>
+    <text x="527" y="231" text-anchor="middle" fill="#c4b5fd">Performance</text>
+    <rect x="612" y="208" width="140" height="34" rx="17" fill="#f87171" fill-opacity="0.18"/>
+    <text x="682" y="231" text-anchor="middle" fill="#fca5a5">Seguridad</text>
+    <rect x="762" y="208" width="104" height="34" rx="17" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="814" y="231" text-anchor="middle" fill="#e2e8f0">IA 🤖</text>
+  </g>
+</svg>

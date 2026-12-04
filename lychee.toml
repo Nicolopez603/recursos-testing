@@ -1,0 +1,25 @@
+# Configuración del link checker (https://lychee.cli.rs)
+
+# Reintentos y tiempos generosos: muchos sitios de práctica son lentos
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 16
+
+# Algunos sitios bloquean user agents de bots
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+# 429 = rate limit, 403 = anti-bot (Cloudflare & co). No significan link muerto.
+accept = ["200..=299", "403", "429"]
+
+# Sitios que bloquean sistemáticamente a los checkers automáticos (falsos positivos)
+exclude = [
+  '^https?://(www\.)?linkedin\.com',
+  '^https?://(www\.)?(x|twitter)\.com',
+  '^https?://(www\.)?amazon\.',
+  '^https?://(www\.)?instagram\.com',
+  # Sitio activo, pero su servidor HTTP/2 es incompatible con el cliente de lychee
+  '^https?://angiejones\.tech',
+]
+
+exclude_path = ["lychee", ".lycheecache"]
