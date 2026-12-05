@@ -614,5 +614,5 @@ Personas y organizaciones que comparten contenido de calidad sobre testing.
 ---
 
 <p align="center">
-  Hecho con ❤️ por <b>Nico López</b> · <a href="https://x.com/nicomlopez">X</a> · <a href="https://www.linkedin.com/in/nicolas-lopez-qa/">LinkedIn</a>
+  Hecho con ❤️ por <b>Nico López</b> · <a href="https://x.com/nicomlopez">X</a> · <a href="https://www.linkedin.com/in/nicolasmlopez1/">LinkedIn</a>
 </p>
