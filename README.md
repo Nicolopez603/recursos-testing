@@ -349,6 +349,7 @@ Testing es una parte esencial del ciclo de vida de cualquier producto: los resul
 | --- | --- |
 | [Appium](https://appium.io/) | El estándar para automatizar Android e iOS con WebDriver |
 | [Maestro](https://github.com/mobile-dev-inc/maestro) | Flujos E2E en YAML, tolerante a la inestabilidad de los dispositivos |
+| [9lives](https://github.com/Quality-Max/9lives-runner) <img src="assets/en.png" width="20" alt="EN"> | Reutilizá las mismas comprobaciones de Playwright Test en Chromium, Android y el simulador de iOS sin Appium. Los controladores móviles son experimentales. |
 
 ### Performance
 
